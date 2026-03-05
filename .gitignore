@@ -1,0 +1,46 @@
+# Dependency directories
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Uploaded files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Database
+*.sql.backup
+
+# Build files
+dist/
+build/
+
+# Temporary files
+temp/
+tmp/
+
+# Package manager locks (optional, uncomment if needed)
+# package-lock.json
+# yarn.lock
